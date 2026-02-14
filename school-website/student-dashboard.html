@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Bright Future Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>BFA Portal</span>
+                </div>
+                <div style="margin-top: 1rem; padding: 1rem; background: rgba(255,255,255,0.1); border-radius: 8px;">
+                    <p style="font-size: 0.9rem; opacity: 0.8;">Welcome,</p>
+                    <p style="font-weight: 600; font-size: 1.1rem;">Rahul Kumar</p>
+                    <p style="font-size: 0.85rem; opacity: 0.7;">Class 10-A | Roll No: 2024101</p>
+                </div>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="#" class="menu-item active">
+                    <i class="fas fa-home"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Attendance</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-book"></i>
+                    <span>Homework</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Results</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-calendar"></i>
+                    <span>Timetable</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-bell"></i>
+                    <span>Notices</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                    <span>Fee Details</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-user"></i>
+                    <span>Profile</span>
+                </a>
+                <a href="index.html" class="menu-item" style="margin-top: 2rem; background: rgba(255,255,255,0.1);">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="dashboard-header">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <h1 style="font-size: 2rem; margin-bottom: 0.5rem;">Student Dashboard</h1>
+                        <p style="color: var(--text-gray);">Track your academic progress and stay updated</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Today's Date</p>
+                        <p style="font-weight: 600; font-size: 1.1rem;">14 February, 2024</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-cards">
+                <div class="dashboard-card">
+                    <div class="card-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="card-value">92%</div>
+                    <div class="card-label">Attendance</div>
+                </div>
+                <div class="dashboard-card">
+                    <div class="card-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="card-value">5</div>
+                    <div class="card-label">Pending Homework</div>
+                </div>
+                <div class="dashboard-card">
+                    <div class="card-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="card-value">A+</div>
+                    <div class="card-label">Overall Grade</div>
+                </div>
+                <div class="dashboard-card">
+                    <div class="card-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <div class="card-value">3</div>
+                    <div class="card-label">New Notices</div>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+                <div class="data-table">
+                    <div class="table-header">
+                        <h3>Recent Homework</h3>
+                        <a href="#" style="color: var(--primary-blue); text-decoration: none; font-weight: 500;">View All</a>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>Topic</th>
+                                <th>Assigned Date</th>
+                                <th>Due Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Mathematics</td>
+                                <td>Quadratic Equations</td>
+                                <td>10 Feb 2024</td>
+                                <td>15 Feb 2024</td>
+                                <td><span style="color: orange; font-weight: 600;">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td>English</td>
+                                <td>Essay Writing</td>
+                                <td>08 Feb 2024</td>
+                                <td>14 Feb 2024</td>
+                                <td><span style="color: green; font-weight: 600;">Submitted</span></td>
+                            </tr>
+                            <tr>
+                                <td>Science</td>
+                                <td>Chemical Reactions</td>
+                                <td>12 Feb 2024</td>
+                                <td>16 Feb 2024</td>
+                                <td><span style="color: orange; font-weight: 600;">Pending</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="data-table">
+                    <div class="table-header">
+                        <h3>Latest Notices</h3>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <div style="padding: 1rem; background: var(--off-white); border-radius: 8px; margin-bottom: 1rem;">
+                            <p style="font-weight: 600; margin-bottom: 0.5rem;">Annual Sports Day</p>
+                            <p style="font-size: 0.85rem; color: var(--text-gray);">20 Feb 2024</p>
+                        </div>
+                        <div style="padding: 1rem; background: var(--off-white); border-radius: 8px; margin-bottom: 1rem;">
+                            <p style="font-weight: 600; margin-bottom: 0.5rem;">Mid-Term Exam Schedule</p>
+                            <p style="font-size: 0.85rem; color: var(--text-gray);">Starting 25 Feb 2024</p>
+                        </div>
+                        <div style="padding: 1rem; background: var(--off-white); border-radius: 8px;">
+                            <p style="font-weight: 600; margin-bottom: 0.5rem;">Science Fair Registration</p>
+                            <p style="font-size: 0.85rem; color: var(--text-gray);">Last date: 18 Feb 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="data-table">
+                <div class="table-header">
+                    <h3>Attendance Summary (This Month)</h3>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Week</th>
+                            <th>Present</th>
+                            <th>Absent</th>
+                            <th>Leave</th>
+                            <th>Percentage</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Week 1 (1-7 Feb)</td>
+                            <td>5 days</td>
+                            <td>1 day</td>
+                            <td>0 days</td>
+                            <td>83%</td>
+                        </tr>
+                        <tr>
+                            <td>Week 2 (8-14 Feb)</td>
+                            <td>6 days</td>
+                            <td>0 days</td>
+                            <td>0 days</td>
+                            <td>100%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Overall (Feb 2024)</strong></td>
+                            <td><strong>11 days</strong></td>
+                            <td><strong>1 day</strong></td>
+                            <td><strong>0 days</strong></td>
+                            <td><strong>92%</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
